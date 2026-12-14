@@ -1,0 +1,20 @@
+.venv/
+__pycache__/
+*.pyc
+data/
+reports/*.json
+*.log
+pytest_out.txt
+pytest_web.txt
+.pytest_cache/
+
+# portfolio safety
+reports/
+*.egg-info/
+.env*
+profiles/
+logs/
+cache/
+datasets_storage/
+private_voice_data/
+*.wav
